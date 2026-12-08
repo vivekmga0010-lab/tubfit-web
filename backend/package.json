@@ -2,7 +2,7 @@
   "name": "backend",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node prepare-uploads.js && node server.js"
   },
   "dependencies": {
     "express": "^4.18.2"
